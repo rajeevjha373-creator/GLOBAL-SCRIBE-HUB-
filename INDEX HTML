@@ -1,0 +1,101 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Scribe Hub - Professional Audio & Video Transcription</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; color: #1f2937; line-height: 1.6; }
+  header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 22px; }
+  nav a { color: #cbd5e1; margin-left: 18px; text-decoration: none; }
+  nav a:hover { color: #fff; }
+  .hero { background: linear-gradient(135deg, #1d4ed8, #0f172a); color: #fff; text-align: center; padding: 80px 20px; }
+  .hero h2 { font-size: 36px; margin-bottom: 12px; }
+  .hero p { max-width: 640px; margin: 0 auto 24px; }
+  .btn { background: #f59e0b; color: #111; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; border: none; cursor: pointer; font-size: 16px; }
+  section { padding: 56px 20px; max-width: 1000px; margin: 0 auto; }
+  section h2 { text-align: center; margin-bottom: 28px; font-size: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .card { background: #f1f5f9; border-radius: 8px; padding: 22px; }
+  .card h3 { margin-bottom: 8px; color: #1d4ed8; }
+  form { background: #f8fafc; padding: 28px; border-radius: 8px; max-width: 560px; margin: 0 auto; }
+  label { display: block; margin: 14px 0 4px; font-weight: bold; }
+  input, select, textarea { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 15px; }
+  form .btn { margin-top: 20px; width: 100%; }
+  footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Global Scribe Hub</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#order">Order</a>
+    <a href="#careers">Join Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Professional Audio & Video Transcription</h2>
+  <p>Accurate, human-checked transcripts in multiple languages, delivered on your deadline.</p>
+  <a href="#order" class="btn">Place an Order</a>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Audio Transcription</h3><p>Interviews, meetings, podcasts, lectures and calls turned into clean text.</p></div>
+    <div class="card"><h3>Video Transcription</h3><p>Accurate text for YouTube, training videos, webinars and films.</p></div>
+    <div class="card"><h3>Multiple Languages</h3><p>Transcription in many languages, including Hindi and English.</p></div>
+    <div class="card"><h3>Subtitles & Translation</h3><p>Subtitle files and translated transcripts for global audiences.</p></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card"><h3>Standard</h3><p>Delivery in 3 to 5 days. Best value. Set your per-minute price here.</p></div>
+    <div class="card"><h3>Fast</h3><p>Delivery in 24 hours. Set your per-minute price here.</p></div>
+    <div class="card"><h3>Rush</h3><p>Delivery in 6 to 12 hours. Set your per-minute price here.</p></div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Place an Order</h2>
+  <form action="https://formspree.io/f/YOUR_ORDER_FORM_ID" method="POST">
+    <label>Name</label><input type="text" name="name" required>
+    <label>Email</label><input type="email" name="email" required>
+    <label>Language</label>
+    <select name="language"><option>English</option><option>Hindi</option><option>Other (mention in notes)</option></select>
+    <label>File Link (Google Drive, Dropbox, etc.)</label><input type="url" name="file_link" required>
+    <label>Deadline</label><input type="date" name="deadline" required>
+    <label>Notes</label><textarea name="notes" rows="3"></textarea>
+    <button class="btn" type="submit">Submit Order</button>
+  </form>
+</section>
+
+<section id="careers">
+  <h2>Join Our Team of Transcribers</h2>
+  <form action="https://formspree.io/f/YOUR_JOB_FORM_ID" method="POST">
+    <label>Name</label><input type="text" name="name" required>
+    <label>Email</label><input type="email" name="email" required>
+    <label>Languages You Work In</label><input type="text" name="languages" required>
+    <label>Experience</label><textarea name="experience" rows="3" required></textarea>
+    <label>Resume Link</label><input type="url" name="resume_link" required>
+    <button class="btn" type="submit">Apply Now</button>
+  </form>
+</section>
+
+<footer id="contact">
+  <p>Global Scribe Hub | contact@globalscribehub.com</p>
+  <p>&copy; 2026 Global Scribe Hub. All rights reserved.</p>
+</footer>
+
+</body>
+</html> 
